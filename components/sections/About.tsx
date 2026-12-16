@@ -31,7 +31,7 @@ export default function About() {
                             transition={{ duration: 0.8 }}
                         >
                             <span className="text-accent uppercase tracking-[0.35em] text-xs mb-4 block font-semibold">
-                                The Vandin Heritage
+                                The Joker Hotel Heritage
                             </span>
                             <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif text-white mb-6 leading-tight">
                                 A Sanctuary of <br />

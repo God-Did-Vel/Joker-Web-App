@@ -47,10 +47,10 @@ export default function Navbar() {
 
           <div className="flex flex-col leading-none">
             <span className="font-serif text-lg md:text-xl font-medium tracking-[0.2em] uppercase text-white group-hover:text-accent transition-colors duration-300">
-              Vandin
+              Joker Hotel
             </span>
             <span className="font-sans text-[8px] md:text-[9px] font-semibold tracking-[0.4em] uppercase text-accent mt-1">
-              Royal Hotel &amp; Suites
+              Hotel &amp; Suites
             </span>
           </div>
         </Link>
@@ -111,8 +111,8 @@ export default function Navbar() {
           <div className="w-12 h-12 rounded-[15px] border border-accent/40 bg-black/60 flex items-center justify-center mb-2">
             <span className="font-cinzel text-accent font-bold text-2xl">V</span>
           </div>
-          <span className="font-serif text-lg uppercase tracking-[0.25em] text-white">Vandin</span>
-          <span className="font-sans text-[9px] uppercase tracking-[0.35em] text-accent font-semibold">Royal Hotel &amp; Suites</span>
+          <span className="font-serif text-lg uppercase tracking-[0.25em] text-white">Joker</span>
+          <span className="font-sans text-[9px] uppercase tracking-[0.35em] text-accent font-semibold">Hotel &amp; Suites</span>
         </div>
 
         <div className="w-24 h-px bg-gradient-to-r from-transparent via-accent to-transparent" />

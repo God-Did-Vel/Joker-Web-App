@@ -41,7 +41,7 @@ export default function FoodBeverage() {
                                 viewport={{ once: true }}
                                 transition={{ delay: 0.2 }}
                             >
-                                At Vandin Royal Hotel &amp; Suites, our master culinary artisans transform seasonal, sustainably sourced produce into unforgettable sensory journeys. From private sommelier tastings to panoramic rooftop dinners.
+                                At Joker Hotel &amp; Suites, our master culinary artisans transform seasonal, sustainably sourced produce into unforgettable sensory journeys. From private sommelier tastings to panoramic rooftop dinners.
                             </motion.p>
                         </div>
 
@@ -76,7 +76,7 @@ export default function FoodBeverage() {
                     <div className="lg:col-span-7 relative min-h-[450px] lg:min-h-full rounded-[15px] overflow-hidden border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.8)] group">
                         <img
                             src="https://res.cloudinary.com/duweg8kpv/image/upload/v1771930902/ricceee_cjmnwu.jpg"
-                            alt="Vandin Fine Dining Showcase"
+                            alt="Joker Hotel Fine Dining Showcase"
                             className="absolute inset-0 w-full h-full object-cover rounded-[15px] group-hover:scale-105 transition-transform duration-1000"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent rounded-[15px]" />
