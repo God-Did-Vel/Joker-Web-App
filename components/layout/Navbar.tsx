@@ -47,7 +47,7 @@ export default function Navbar() {
 
           <div className="flex flex-col leading-none">
             <span className="font-serif text-lg md:text-xl font-medium tracking-[0.2em] uppercase text-white group-hover:text-accent transition-colors duration-300">
-              Joker Hotel
+              Joker
             </span>
             <span className="font-sans text-[8px] md:text-[9px] font-semibold tracking-[0.4em] uppercase text-accent mt-1">
               Hotel &amp; Suites
